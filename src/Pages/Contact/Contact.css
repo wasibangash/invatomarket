@@ -1,0 +1,9 @@
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #fff4e5; /* light yellow bg */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

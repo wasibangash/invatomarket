@@ -1,0 +1,42 @@
+.hover-underline {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.hover-underline::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #fcc70b;
+  left: 0;
+  bottom: 0;
+  transition: width 0.3s;
+}
+
+.hover-underline:hover::after {
+  width: 100%;
+}
+
+.hover-underline:hover {
+  color: black !important;
+}
+
+/* Active link styling */
+.nav-link.active {
+  color: black !important;
+  font-weight: 600;
+    border-bottom: 2px solid #fcc70b;
+}
+
+
+.vr{
+    height: 60px;
+    border-left: 1px solid #afaeae;
+}
+
+.btn-hover:hover{
+    background-color: black !important;
+    color: white !important;
+}

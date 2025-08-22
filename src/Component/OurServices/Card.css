@@ -1,0 +1,14 @@
+.card-title:hover {
+  color: #fcc70b;
+}
+
+.corner-img {
+  bottom: -25px;
+  right: 20px;
+  width: 60px;
+  height: 55px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+
+

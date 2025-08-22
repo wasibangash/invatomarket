@@ -1,0 +1,37 @@
+.solar-team-card {
+  transition: transform 0.3s ease;
+  background-color: transparent;
+  color: white;
+  height: 100%;
+}
+
+.solar-team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-line {
+  width: 25px;
+  height: 3px;
+  background-color: #f6a235;
+}
+
+.solarteamworkhead {
+  background-color: #f6a235;
+  padding: 40px;
+  text-align: center;
+}
+
+.solar-team-work-section {
+  background-image: url(../../assets/images/stats-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 50px 0;
+}
+
+.element-shape{
+        margin-top: -5px;
+    position: relative;
+    z-index: 9999;
+    height: 14px;
+}

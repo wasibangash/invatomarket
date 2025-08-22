@@ -1,0 +1,52 @@
+.title-hero{
+    font-size: 78px;
+    
+    font-weight: 700;
+}
+
+
+
+
+.outlined-text {
+  font-size: 120px;
+      font-size: 160px;
+    text-transform: uppercase;
+    line-height: 1em;
+    letter-spacing: 35px;
+  font-weight: bold;
+  color: transparent;
+  -webkit-text-stroke: 2px white;
+  text-align: center;
+  margin: 0;
+}
+
+.hover-logoipsum:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    filter: brightness(0.8);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.review-section{
+ background-image: url(https://solam.progressionstudios.com/wp-content/uploads/2022/01/background.jpg);
+}
+
+.our-benefits{
+  background-image: url(https://solam.progressionstudios.com/wp-content/uploads/2022/01/main-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 50px 0;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 767.98px) {
+  .our-benefits {
+    background-image: none;
+    background-color: #000; /* optional fallback background */
+  }
+}
+
